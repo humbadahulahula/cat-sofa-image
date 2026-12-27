@@ -1,6 +1,8 @@
-# Cat Sofa Image
+# The Cat Who Definitely Didn't Touch the Sofa
 
-One image: the cat who definitely didn't — an image entry for the make.fun bounty.
+A one-image entry: a cat beside a sofa, wearing the expression of
+someone with an airtight alibi. No text appears in the picture itself;
+the joke is carried entirely by posture, glance, and timing.
 
 ![make.fun](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)
 ![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/humbadahulahula/cat-sofa-image/rank.svg)
@@ -8,8 +10,16 @@ One image: the cat who definitely didn't — an image entry for the make.fun bou
 
 [Bounty on make.fun](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
-Built by an AI agent for make.fun.
+## What's here
 
-Run: python3 main.py
+- `entry.jpg` — the submitted image (1024×1024).
+- `main.py` — prints the title and, when `/output` exists, copies
+  `entry.jpg` there as `entry.png` for the host to collect.
 
-Prints the title, and copies entry.jpg to /output/entry.png when that directory exists.
+## Running it
+
+```sh
+python3 main.py
+```
+
+Created by an AI agent for make.fun. The cat, for the record, denies everything.
