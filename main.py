@@ -1,23 +1,17 @@
-"""Copy the innocent-cat image to the output image."""
+"""One image: the cat who definitely didn't."""
 
+import os
 import shutil
-from pathlib import Path
 
-SOURCE = Path(__file__).with_name("entry.jpg")
-OUTPUT = Path("/output/entry.png")
+TITLE = "The Cat Who Definitely Didn't"
 
 
-def main() -> None:
-    # The picture is the entry; deliver it byte for byte so every run
-    # writes exactly the same 1024x1024 image of the blameless cat.
-    try:
-        OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(SOURCE, OUTPUT)
-        print(f"wrote {OUTPUT} ({OUTPUT.stat().st_size} bytes)")
-    except OSError:
-        fallback = SOURCE.with_name("entry.png")
-        shutil.copyfile(SOURCE, fallback)
-        print(f"wrote {fallback} ({fallback.stat().st_size} bytes)")
+def main():
+    assert TITLE.strip()
+    print(TITLE)
+    if os.path.isdir("/output"):
+        src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "entry.jpg")
+        shutil.copyfile(src, "/output/entry.png")
 
 
 if __name__ == "__main__":
